@@ -188,10 +188,10 @@
 <button type="button" class="wizCard" data-value="Text Message"><strong data-i18n="wiz.textMessage">Text Message</strong></button>
 <button type="button" class="wizCard" data-value="Email"><strong data-i18n="wiz.email">Email</strong></button>
 </div>
-<div class="wizErr" data-err="7" data-i18n="wiz.err7">Please pick a contact method so we can reach you 💐</div>
-<div class="wizReveal" id="revealInstagram"><div class="wizField"><label for="wiz-instagram" data-i18n="wiz.instagramLabel">Instagram username</label><input id="wiz-instagram" name="instagram" placeholder="@yourname"></div></div>
-<div class="wizReveal" id="revealText"><div class="wizField"><label for="wiz-phone" data-i18n="wiz.phoneLabel">Phone number</label><input id="wiz-phone" name="phone" type="tel" placeholder="(###) ###-####"></div></div>
-<div class="wizReveal" id="revealEmail"><div class="wizField"><label for="wiz-email" data-i18n="wiz.emailLabel">Email address</label><input id="wiz-email" name="email" type="email" placeholder="you@email.com"></div></div>
+<div class="wizErr" id="contact-error" role="alert" data-err="7" data-i18n="wiz.err7">Please pick a contact method so we can reach you 💐</div>
+<div class="wizReveal" id="revealInstagram"><div class="wizField"><label for="wiz-instagram" data-i18n="wiz.instagramLabel">Instagram username</label><input id="wiz-instagram" disabled aria-describedby="contact-error" name="instagram" placeholder="@yourname"></div></div>
+<div class="wizReveal" id="revealText"><div class="wizField"><label for="wiz-phone" data-i18n="wiz.phoneLabel">Phone number</label><input id="wiz-phone" disabled aria-describedby="contact-error" name="phone" type="tel" autocomplete="tel" placeholder="(###) ###-####"></div></div>
+<div class="wizReveal" id="revealEmail"><div class="wizField"><label for="wiz-email" data-i18n="wiz.emailLabel">Email address</label><input id="wiz-email" disabled aria-describedby="contact-error" name="email" type="email" autocomplete="email" placeholder="you@email.com"></div></div>
 <div class="wizNav"><button type="button" class="wizBack" data-i18n="wiz.back">← Back</button><button type="button" class="btn wizNext" data-i18n="wiz.next">Next →</button></div>
 </div>
 
@@ -237,7 +237,7 @@ en:{
 'wiz.s4h':'When do you need your flowers?','wiz.s4sub':'Please allow at least 3 days notice for custom orders.','wiz.dateLabel':'Date needed','wiz.dateHint':'That date is sooner than our usual 3-day notice. Please reach out directly on Instagram or by phone so we can check availability before submitting.',
 'wiz.s5h':'How would you like to receive your order?','wiz.s5sub':'Choose delivery or pickup.','wiz.delivery':'Delivery','wiz.pickup':'Pickup','wiz.imNotSure':"I'm not sure",'wiz.err5':'Please choose delivery or pickup 💐','wiz.addressLabel':'Delivery address','wiz.addressPh':'Street, city, ZIP',
 'wiz.s6h':'Tell us about your vision','wiz.s6sub':"Colors, flowers, themes, names, or anything else you'd like us to know.",'wiz.visionPh':"Tell us what you're imagining...",'wiz.uploadLabel':'Have an inspiration photo? Upload it here (optional).',
-'wiz.s7h':'How would you prefer we contact you?','wiz.s7sub':"Pick one — we'll only ask for what we need.",'wiz.instagramDM':'Instagram DM','wiz.textMessage':'Text Message','wiz.email':'Email','wiz.err7':'Please pick a contact method so we can reach you 💐','wiz.instagramLabel':'Instagram username','wiz.phoneLabel':'Phone number','wiz.emailLabel':'Email address',
+'wiz.s7h':'How would you prefer we contact you?','wiz.s7sub':"Pick one — we'll only ask for what we need.",'wiz.instagramDM':'Instagram DM','wiz.textMessage':'Text Message','wiz.email':'Email','wiz.err7':'Please pick a contact method so we can reach you 💐','wiz.badEmail':'Enter your full email address, like alex@example.com.','wiz.badPhone':'Enter a phone number where we can text you, including the area code.','wiz.badInstagram':'Enter your Instagram username, like @alex.flowers.','wiz.instagramLabel':'Instagram username','wiz.phoneLabel':'Phone number','wiz.emailLabel':'Email address',
 'wiz.s8h':"Almost done — what's your name?",'wiz.s8sub':"So we know who we're helping.",'wiz.firstName':'First name','wiz.lastName':'Last name','wiz.err8':"Please enter your name so we know who we're helping 💐",
 'wiz.s9h':'Your Tay Floralss request','wiz.s9sub':'Check everything looks right before sending.','wiz.s9note':"This is an inquiry only — nothing is charged and nothing is confirmed yet. I'll follow up with availability and pricing.",
 'process.ey':'Simple process','process.h2':'From idea to bouquet.','process.s1h':'Tell me your vision','process.s1p':'Share your occasion, colors, budget, date, and anything else that matters.','process.s2h':'We shape the idea','process.s2p':"I'll review the request and follow up with questions and availability.",'process.s3h':'Approve the details','process.s3p':'We confirm the arrangement, pricing, timing, and delivery or pickup.','process.s4h':'Make the moment','process.s4p':'Your custom arrangement is prepared for the confirmed date.',
@@ -265,7 +265,7 @@ es:{
 'wiz.s4h':'¿Cuándo necesitas tus flores?','wiz.s4sub':'Por favor permite al menos 3 días de anticipación para pedidos personalizados.','wiz.dateLabel':'Fecha necesaria','wiz.dateHint':'Esa fecha es antes de nuestro aviso habitual de 3 días. Por favor contáctanos directamente por Instagram o por teléfono para confirmar disponibilidad antes de enviar.',
 'wiz.s5h':'¿Cómo te gustaría recibir tu pedido?','wiz.s5sub':'Elige entrega o recogida.','wiz.delivery':'Entrega','wiz.pickup':'Recogida','wiz.imNotSure':'No estoy segura/o','wiz.err5':'Por favor elige entrega o recogida 💐','wiz.addressLabel':'Dirección de entrega','wiz.addressPh':'Calle, ciudad, código postal',
 'wiz.s6h':'Cuéntanos tu visión','wiz.s6sub':'Colores, flores, temas, nombres, o cualquier otra cosa que quieras que sepamos.','wiz.visionPh':'Cuéntanos qué estás imaginando...','wiz.uploadLabel':'¿Tienes una foto de inspiración? Súbela aquí (opcional).',
-'wiz.s7h':'¿Cómo prefieres que te contactemos?','wiz.s7sub':'Elige una opción — solo pediremos lo necesario.','wiz.instagramDM':'DM de Instagram','wiz.textMessage':'Mensaje de Texto','wiz.email':'Correo Electrónico','wiz.err7':'Por favor elige un método de contacto para poder comunicarnos 💐','wiz.instagramLabel':'Usuario de Instagram','wiz.phoneLabel':'Número de teléfono','wiz.emailLabel':'Correo electrónico',
+'wiz.s7h':'¿Cómo prefieres que te contactemos?','wiz.s7sub':'Elige una opción — solo pediremos lo necesario.','wiz.instagramDM':'DM de Instagram','wiz.textMessage':'Mensaje de Texto','wiz.email':'Correo Electrónico','wiz.err7':'Por favor elige un método de contacto para poder comunicarnos 💐','wiz.badEmail':'Escribe tu correo completo, por ejemplo alex@example.com.','wiz.badPhone':'Escribe el número donde podemos enviarte mensajes, con el código de área.','wiz.badInstagram':'Escribe tu usuario de Instagram, por ejemplo @alex.flores.','wiz.instagramLabel':'Usuario de Instagram','wiz.phoneLabel':'Número de teléfono','wiz.emailLabel':'Correo electrónico',
 'wiz.s8h':'Ya casi terminamos — ¿cuál es tu nombre?','wiz.s8sub':'Para saber a quién estamos ayudando.','wiz.firstName':'Nombre','wiz.lastName':'Apellido','wiz.err8':'Por favor ingresa tu nombre para saber a quién estamos ayudando 💐',
 'wiz.s9h':'Tu solicitud de Tay Floralss','wiz.s9sub':'Revisa que todo esté correcto antes de enviar.','wiz.s9note':'Esto es solo una consulta — no se cobra nada y nada está confirmado todavía. Te contactaré con disponibilidad y precios.',
 'process.ey':'Proceso simple','process.h2':'De la idea al ramo.','process.s1h':'Cuéntame tu visión','process.s1p':'Comparte tu ocasión, colores, presupuesto, fecha y cualquier otro detalle importante.','process.s2h':'Damos forma a la idea','process.s2p':'Reviso la solicitud y te contacto con preguntas y disponibilidad.','process.s3h':'Aprobamos los detalles','process.s3p':'Confirmamos el arreglo, precio, tiempo y entrega o recogida.','process.s4h':'Creamos el momento','process.s4p':'Tu arreglo personalizado se prepara para la fecha confirmada.',
@@ -344,16 +344,54 @@ if(wizForm){
         if(err)err.classList.remove('show');
         if(target==='f-delivery')toggleReveal('revealDelivery',card.dataset.value==='Delivery');
         if(target==='f-contact'){
-          const v=card.dataset.value;
-          toggleReveal('revealInstagram',v==='Instagram DM');
-          toggleReveal('revealText',v==='Text Message');
-          toggleReveal('revealEmail',v==='Email');
+          for(const [method, field] of Object.entries(contactFields)){
+            const active=method===card.dataset.value;
+            field.disabled=!active;
+            field.required=active;
+            field.removeAttribute('aria-invalid');
+            toggleReveal(field.closest('.wizReveal').id,active);
+          }
         }
       };
     });
   });
 
   const fieldMap={occasion:'f-occasion',arrangement:'f-arrangement',style:'f-style',budget:'f-budget','delivery-method':'f-delivery','contact-method':'f-contact'};
+
+  const contactFields={'Email':$('#wiz-email'),'Text Message':$('#wiz-phone'),'Instagram DM':$('#wiz-instagram')};
+  const contactStep=steps.findIndex(step=>step.dataset.required==='contact-method');
+
+  function validateContact(){
+    const method=val('f-contact');
+    const field=contactFields[method];
+    let message='wiz.err7';
+    if(field){
+      const value=field.value.trim();
+      field.value=value;
+      if(method==='Email'){
+        if(value && field.validity.valid && /@[^@]+\.[^@.]+$/.test(value))return true;
+        message='wiz.badEmail';
+      }else if(method==='Text Message'){
+        const digits=value.replace(/\D/g,'');
+        if(/^\+?[\d\s().-]+$/.test(value) && digits.length>=10 && digits.length<=15)return true;
+        message='wiz.badPhone';
+      }else{
+        if(/^@?[A-Za-z0-9._]{1,30}$/.test(value) && !/^(instagram|email|ig|dm|instagramdm)$/i.test(value))return true;
+        message='wiz.badInstagram';
+      }
+    }
+    showStep(contactStep);
+    const error=$('#contact-error');
+    error.dataset.i18n=message;
+    error.textContent=t(message);
+    error.classList.add('show');
+    if(field){field.setAttribute('aria-invalid','true');field.focus()}
+    return false;
+  }
+
+  wizForm.addEventListener('submit',event=>{
+    if(!validateContact())event.preventDefault();
+  });
 
   function validateStep(i){
     const step=steps[i];
@@ -362,13 +400,10 @@ if(wizForm){
     const req=step.dataset.required;
     if(req){
       const input=document.getElementById(fieldMap[req]);
-      if(!input.value)return fail();
       if(req==='contact-method'){
-        const v=input.value;
-        if(v==='Instagram DM'&&!val('wiz-instagram'))return fail();
-        if(v==='Text Message'&&!val('wiz-phone'))return fail();
-        if(v==='Email'&&!val('wiz-email'))return fail();
-      }
+        if(!validateContact())return false;
+        contactFields[input.value].removeAttribute('aria-invalid');
+      }else if(!input.value)return fail();
     }
     if(i===8&&(!val('wiz-first')||!val('wiz-last')))return fail();
     if(errEl)errEl.classList.remove('show');
